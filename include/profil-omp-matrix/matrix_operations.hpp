@@ -4,7 +4,31 @@
 #include <span>
 #include <cstddef>
 
-void multiply_serial(
+void multiply_generic(
+    std::span<const double> A,
+    std::span<const double> B,
+    std::span<double> C,
+    size_t M,
+    size_t K,
+    size_t N);
+
+void multiply_generic_transposed(
+    std::span<const double> A,
+    std::span<const double> B,
+    std::span<double> C,
+    size_t M,
+    size_t K,
+    size_t N);
+
+void multiply_naive(
+    std::span<const double> A,
+    std::span<const double> B,
+    std::span<double> C,
+    size_t M,
+    size_t K,
+    size_t N);
+
+void multiply_transposed(
     std::span<const double> A,
     std::span<const double> B,
     std::span<double> C,
